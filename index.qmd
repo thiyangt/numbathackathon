@@ -19,8 +19,7 @@ index_file <- here::here("extdata", "question-index.csv")
 validate_question_bank(index_file)
 ```
 
-## Multiple Questions per Page
-
+# Multiple Questions per Page
 
 ```{r, echo=FALSE}
 build_quiz(
@@ -29,12 +28,13 @@ build_quiz(
   generated_dir = here("generated"),
   output_dir = here("output"),
   question_per_page = FALSE,
-  cover_page = "None",
+  cover_page = "None"
 )
-
 ```
 
-## Question Paper with a Cover Page and One Question per Page
+![](f0.png)
+
+# Question Paper with a Cover Page and One Question per Page
 
 ```{r, echo=FALSE}
 build_quiz(
@@ -52,7 +52,7 @@ build_quiz(
 
 ![](f2.png)
 
-## Include a Cover Page
+# Include a Cover Page
 
 ```{r, eval=FALSE}
 build_quiz(
@@ -72,6 +72,6 @@ build_quiz(
 
 ![](f4.png)
 
-## Monash University Paper Cover
+# Monash University Paper Cover
 
 ![](f6.png)
