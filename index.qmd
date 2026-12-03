@@ -21,7 +21,7 @@ validate_question_bank(index_file)
 
 # Multiple Questions per Page
 
-```{r, echo=FALSE}
+```{r, echo=TRUE, eval=FALSE}
 build_quiz(
   index_file = index_file,
   ids = c("example-choice", "example-multichoice"),
@@ -34,9 +34,9 @@ build_quiz(
 
 ![](f0.png)
 
-# Question Paper with a Cover Page and One Question per Page
+#  One Question per Page
 
-```{r, echo=FALSE}
+```{r, echo=TRUE, eval=FALSE}
 build_quiz(
   index_file = index_file,
   ids = c("example-choice", "example-multichoice"),
@@ -52,9 +52,9 @@ build_quiz(
 
 ![](f2.png)
 
-# Include a Cover Page
+# Question Paper with a Cover Page and One Question per Page
 
-```{r, eval=FALSE}
+```{r, echo=TRUE, eval=FALSE}
 build_quiz(
   index_file = index_file,
   ids = c("example-choice", "example-multichoice"),
