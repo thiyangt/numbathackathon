@@ -1,0 +1,73 @@
+---
+title: "echosanctuary"
+format: html
+editor: visual
+---
+
+## Pacakges
+
+```{r}
+library(ecosanctuary)
+library(here)
+```
+
+## Example data
+
+```{r}
+here::here("extdata")
+index_file <- here::here("extdata", "question-index.csv")
+validate_question_bank(index_file)
+```
+
+## Multiple Questions per Page
+
+
+```{r, echo=FALSE}
+build_quiz(
+  index_file = index_file,
+  ids = c("example-choice", "example-multichoice"),
+  generated_dir = here("generated"),
+  output_dir = here("output"),
+  question_per_page = FALSE,
+  cover_page = "None",
+)
+
+```
+
+## Question Paper with a Cover Page and One Question per Page
+
+```{r, echo=FALSE}
+build_quiz(
+  index_file = index_file,
+  ids = c("example-choice", "example-multichoice"),
+  generated_dir = here("generated"),
+  output_dir = here("output"),
+  question_per_page = TRUE,
+  cover_page = "None",
+)
+
+```
+
+![](f1.png)
+
+![](f2.png)
+
+## Include a Cover Page
+
+```{r, eval=FALSE}
+build_quiz(
+  index_file = index_file,
+  ids = c("example-choice", "example-multichoice"),
+  generated_dir = here("generated"),
+  output_dir = here("output"),
+  question_per_page = TRUE,
+  cover_page = "PDF",
+  cover_file = here::here("inst", "extdata", "monash-exam-cover.pdf")
+)
+```
+
+![](f3.png)
+
+
+
+![](f4.png)
