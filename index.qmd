@@ -1,17 +1,23 @@
 ---
 title: "echosanctuary"
-format: html
 editor: visual
+format:
+  html:
+    toc: true
+    number-sections: true
+    toc-depth: 1
+    toc-location: left
+    toc-title: "On this page"
 ---
 
-## Pacakges
+# Pacakges
 
 ```{r}
 library(ecosanctuary)
 library(here)
 ```
 
-## Example data
+# Example data
 
 ```{r}
 here::here("extdata")

@@ -76,10 +76,25 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 </head>
 
-<body class="fullcontent quarto-light">
+<body class="quarto-light">
 
-<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
-
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article toc-left">
+<div id="quarto-sidebar-toc-left" class="sidebar toc-left">
+  <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#pacakges" id="toc-pacakges" class="nav-link active" data-scroll-target="#pacakges"><span class="header-section-number">1</span> Pacakges</a></li>
+  <li><a href="#example-data" id="toc-example-data" class="nav-link" data-scroll-target="#example-data"><span class="header-section-number">2</span> Example data</a></li>
+  <li><a href="#multiple-questions-per-page" id="toc-multiple-questions-per-page" class="nav-link" data-scroll-target="#multiple-questions-per-page"><span class="header-section-number">3</span> Multiple Questions per Page</a></li>
+  <li><a href="#one-question-per-page" id="toc-one-question-per-page" class="nav-link" data-scroll-target="#one-question-per-page"><span class="header-section-number">4</span> One Question per Page</a></li>
+  <li><a href="#question-paper-with-a-cover-page-and-one-question-per-page" id="toc-question-paper-with-a-cover-page-and-one-question-per-page" class="nav-link" data-scroll-target="#question-paper-with-a-cover-page-and-one-question-per-page"><span class="header-section-number">5</span> Question Paper with a Cover Page and One Question per Page</a></li>
+  <li><a href="#monash-university-paper-cover" id="toc-monash-university-paper-cover" class="nav-link" data-scroll-target="#monash-university-paper-cover"><span class="header-section-number">6</span> Monash University Paper Cover</a></li>
+  </ul>
+</nav>
+</div>
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+</div>
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -101,8 +116,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<section id="pacakges" class="level2">
-<h2 class="anchored" data-anchor-id="pacakges">Pacakges</h2>
+<section id="pacakges" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Pacakges</h1>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ecosanctuary)</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(here)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -111,8 +126,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </section>
-<section id="example-data" class="level2">
-<h2 class="anchored" data-anchor-id="example-data">Example data</h2>
+<section id="example-data" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Example data</h1>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"extdata"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
@@ -122,8 +137,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">validate_question_bank</span>(index_file)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="multiple-questions-per-page" class="level1">
-<h1>Multiple Questions per Page</h1>
+<section id="multiple-questions-per-page" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Multiple Questions per Page</h1>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">build_quiz</span>(</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">index_file =</span> index_file,</span>
@@ -136,8 +151,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 <p><img src="f0.png" class="img-fluid"></p>
 </section>
-<section id="one-question-per-page" class="level1">
-<h1>One Question per Page</h1>
+<section id="one-question-per-page" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> One Question per Page</h1>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">build_quiz</span>(</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">index_file =</span> index_file,</span>
@@ -151,8 +166,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><img src="f1.png" class="img-fluid"></p>
 <p><img src="f2.png" class="img-fluid"></p>
 </section>
-<section id="question-paper-with-a-cover-page-and-one-question-per-page" class="level1">
-<h1>Question Paper with a Cover Page and One Question per Page</h1>
+<section id="question-paper-with-a-cover-page-and-one-question-per-page" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Question Paper with a Cover Page and One Question per Page</h1>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">build_quiz</span>(</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">index_file =</span> index_file,</span>
@@ -167,8 +182,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><img src="f3.png" class="img-fluid"></p>
 <p><img src="f4.png" class="img-fluid"></p>
 </section>
-<section id="monash-university-paper-cover" class="level1">
-<h1>Monash University Paper Cover</h1>
+<section id="monash-university-paper-cover" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> Monash University Paper Cover</h1>
 <p><img src="f6.png" class="img-fluid"></p>
 </section>
 
